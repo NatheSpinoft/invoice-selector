@@ -1,0 +1,36 @@
+# ========================
+# Python / Flask
+# ========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+invoice.db
+
+# PDF outputs
+*.pdf
+
+# Flask instance folder
+instance/
+
+# Environment variables
+.venv
+*.venv
+
+# Logs and debug files
+*.log
+*.bak
+*.tmp
+*.cache
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
